@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <style>
+
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      background-color: pink;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    .table {
+      display: grid;
+      grid-template-columns: repeat(18, 45px);
+      gap: 3px;
+      justify-content: center;
+    }
+
+    .el {
+      border: 1px solid #000;
+      padding: 3px;
+      font-size: 10px;
+      background: #fff;
+      border-radius: 4px;
+    }
+
+    .sp {
+      background: 0;
+      border: 0;
+    }
+
+    /* Row-based background colors */
+    /* Row 1 */
+    .row1 .el {
+      background-color: #ffcccc;
+    }
+
+    /* Row 2 */
+    .row2 .el {
+      background-color: #ffe6b3;
+    }
+
+    /* Row 3 */
+    .row3 .el {
+      background-color: #ffffb3;
+    }
+
+    /* Row 4 */
+    .row4 .el {
+      background-color: #ccffcc;
+    }
+
+    /* Row 5 */
+    .row5 .el {
+      background-color: #b3e6ff;
+    }
+
+    /* Row 6 */
+    .row6 .el {
+      background-color: #d9b3ff;
+    }
+
+    /* Row 7 */
+    .row7 .el {
+      background-color: #ffb3e6;
+    }
+
+    /* Lanthanides */
+    .lanthanides .el {
+      background-color: #e0e0e0;
+    }
+
+    /* Actinides */
+    .actinides .el {
+      background-color: #c2c2c2;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Periodic Table (118 Elements)</h2>
+  <div class="table">
+
+    <!-- Row 1 -->
+    <div class="row1 el">H<br>1</div>
+    <div class="sp" style="grid-column:span 16"></div>
+    <div class="row1 el">He<br>2</div>
+
+    <!-- Row 2 -->
+    <div class="row2 el">Li<br>3</div>
+    <div class="row2 el">Be<br>4</div>
+    <div class="sp" style="grid-column:span 10"></div>
+    <div class="row2 el">B<br>5</div>
+    <div class="row2 el">C<br>6</div>
+    <div class="row2 el">N<br>7</div>
+    <div class="row2 el">O<br>8</div>
+    <div class="row2 el">F<br>9</div>
+    <div class="row2 el">Ne<br>10</div>
+
+    <!-- Row 3 -->
+    <div class="row3 el">Na<br>11</div>
+    <div class="row3 el">Mg<br>12</div>
+    <div class="sp" style="grid-column:span 10"></div>
+    <div class="row3 el">Al<br>13</div>
+    <div class="row3 el">Si<br>14</div>
+    <div class="row3 el">P<br>15</div>
+    <div class="row3 el">S<br>16</div>
+    <div class="row3 el">Cl<br>17</div>
+    <div class="row3 el">Ar<br>18</div>
+
+    <!-- Row 4 -->
+    <div class="row4 el">K<br>19</div>
+    <div class="row4 el">Ca<br>20</div>
+    <div class="row4 el">Sc<br>21</div>
+    <div class="row4 el">Ti<br>22</div>
+    <div class="row4 el">V<br>23</div>
+    <div class="row4 el">Cr<br>24</div>
+    <div class="row4 el">Mn<br>25</div>
+    <div class="row4 el">Fe<br>26</div>
+    <div class="row4 el">Co<br>27</div>
+    <div class="row4 el">Ni<br>28</div>
+    <div class="row4 el">Cu<br>29</div>
+    <div class="row4 el">Zn<br>30</div>
+    <div class="row4 el">Ga<br>31</div>
+    <div class="row4 el">Ge<br>32</div>
+    <div class="row4 el">As<br>33</div>
+    <div class="row4 el">Se<br>34</div>
+    <div class="row4 el">Br<br>35</div>
+    <div class="row4 el">Kr<br>36</div>
+
+    <!-- Row 5 -->
+    <div class="row5 el">Rb<br>37</div>
+    <div class="row5 el">Sr<br>38</div>
+    <div class="row5 el">Y<br>39</div>
+    <div class="row5 el">Zr<br>40</div>
+    <div class="row5 el">Nb<br>41</div>
+    <div class="row5 el">Mo<br>42</div>
+    <div class="row5 el">Tc<br>43</div>
+    <div class="row5 el">Ru<br>44</div>
+    <div class="row5 el">Rh<br>45</div>
+    <div class="row5 el">Pd<br>46</div>
+    <div class="row5 el">Ag<br>47</div>
+    <div class="row5 el">Cd<br>48</div>
+    <div class="row5 el">In<br>49</div>
+    <div class="row5 el">Sn<br>50</div>
+    <div class="row5 el">Sb<br>51</div>
+    <div class="row5 el">Te<br>52</div>
+    <div class="row5 el">I<br>53</div>
+    <div class="row5 el">Xe<br>54</div>
+
+    <!-- Row 6 -->
+    <div class="row6 el">Cs<br>55</div>
+    <div class="row6 el">Ba<br>56</div>
+    <div class="sp"></div>
+    <div class="row6 el">Hf<br>72</div>
+    <div class="row6 el">Ta<br>73</div>
+    <div class="row6 el">W<br>74</div>
+    <div class="row6 el">Re<br>75</div>
+    <div class="row6 el">Os<br>76</div>
+    <div class="row6 el">Ir<br>77</div>
+    <div class="row6 el">Pt<br>78</div>
+    <div class="row6 el">Au<br>79</div>
+    <div class="row6 el">Hg<br>80</div>
+    <div class="row6 el">Tl<br>81</div>
+    <div class="row6 el">Pb<br>82</div>
+    <div class="row6 el">Bi<br>83</div>
+    <div class="row6 el">Po<br>84</div>
+    <div class="row6 el">At<br>85</div>
+    <div class="row6 el">Rn<br>86</div>
+
+    <!-- Row 7 -->
+    <div class="row7 el">Fr<br>87</div>
+    <div class="row7 el">Ra<br>88</div>
+    <div class="sp"></div>
+    <div class="row7 el">Rf<br>104</div>
+    <div class="row7 el">Db<br>105</div>
+    <div class="row7 el">Sg<br>106</div>
+    <div class="row7 el">Bh<br>107</div>
+    <div class="row7 el">Hs<br>108</div>
+    <div class="row7 el">Mt<br>109</div>
+    <div class="row7 el">Ds<br>110</div>
+    <div class="row7 el">Rg<br>111</div>
+    <div class="row7 el">Cn<br>112</div>
+    <div class="row7 el">Nh<br>113</div>
+    <div class="row7 el">Fl<br>114</div>
+    <div class="row7 el">Mc<br>115</div>
+    <div class="row7 el">Lv<br>116</div>
+    <div class="row7 el">Ts<br>117</div>
+    <div class="row7 el">Og<br>118</div>
+
+    <!-- Lanthanides -->
+    <div class="sp" style="grid-column:3"></div>
+    <div class="lanthanides el">La<br>57</div>
+    <div class="lanthanides el">Ce<br>58</div>
+    <div class="lanthanides el">Pr<br>59</div>
+    <div class="lanthanides el">Nd<br>60</div>
+    <div class="lanthanides el">Pm<br>61</div>
+    <div class="lanthanides el">Sm<br>62</div>
+    <div class="lanthanides el">Eu<br>63</div>
+    <div class="lanthanides el">Gd<br>64</div>
+    <div class="lanthanides el">Tb<br>65</div>
+    <div class="lanthanides el">Dy<br>66</div>
+    <div class="lanthanides el">Ho<br>67</div>
+    <div class="lanthanides el">Er<br>68</div>
+    <div class="lanthanides el">Tm<br>69</div>
+    <div class="lanthanides el">Yb<br>70</div>
+    <div class="lanthanides el">Lu<br>71</div>
+
+    <!-- Actinides -->
+    <div class="sp" style="grid-column:3"></div>
+    <div class="actinides el">Ac<br>89</div>
+    <div class="actinides el">Th<br>90</div>
+    <div class="actinides el">Pa<br>91</div>
+    <div class="actinides el">U<br>92</div>
+    <div class="actinides el">Np<br>93</div>
+    <div class="actinides el">Pu<br>94</div>
+    <div class="actinides el">Am<br>95</div>
+    <div class="actinides el">Cm<br>96</div>
+    <div class="actinides el">Bk<br>97</div>
+    <div class="actinides el">Cf<br>98</div>
+    <div class="actinides el">Es<br>99</div>
+    <div class="actinides el">Fm<br>100</div>
+    <div class="actinides el">Md<br>101</div>
+    <div class="actinides el">No<br>102</div>
+    <div class="actinides el">Lr<br>103</div>
+  </div>
+</body>
+
+</html>
